@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrekPilot 隐私政策与用户协议</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --sub: #374151;
+      --muted: #6b7280;
+      --accent: #059669;
+      --border: #e5e7eb;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 17px;
+      color: var(--accent);
+      margin: 22px 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--sub);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th {
+      background: #f3f4f6;
+      color: var(--text);
+    }
+    .box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: #065f46;
+      margin: 14px 0;
+    }
+    .warn {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: #991b1b;
+      margin: 14px 0;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>TrekPilot 隐私政策</h1>
+    <div class="meta">
+      应用名称：TrekPilot（离线户外徒步副驾驶）<br />
+      包名：com.trekpilot.app<br />
+      更新日期：2026 年 12 月 30 日 · 生效日期：2026 年 12 月 30 日
+    </div>
+
+    <div class="box">
+      <strong>核心承诺（100% 本地优先 · 零云端上传）：</strong>
+      TrekPilot 是一款面向户外徒步者的离线工具应用。我们<strong>不设立账号体系、不接入任何第三方广告或统计分析 SDK、不收集您的设备唯一标识符（IMEI / OAID / Android ID / MAC 地址）</strong>，您的所有轨迹、位置、装备记录与离线 AI 对话均仅存储在您本机设备中。
+    </div>
+
+    <h2>一、我们如何收集与使用权限</h2>
+    <p>在您首次打开应用并明确点击「同意并开始使用」前，本应用不会申请或调用任何系统敏感权限。您在使用以下特定功能时，我们仅按需向您申请对应权限：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>系统权限</th>
+          <th>使用场景</th>
+          <th>是否上传服务器</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>精确位置（ACCESS_FINE_LOCATION）</td>
+          <td>仅在您主动点击「定位」或「开始出发导航」时<strong>单次按需获取</strong>当前 GPS 坐标，用于在本地计算轨迹进度、偏航距离与最近营地。绝不进行后台持续定位。</td>
+          <td>绝不上传</td>
+        </tr>
+        <tr>
+          <td>网络访问（INTERNET）</td>
+          <td>仅在您主动使用在线功能时（如缓存离线地图瓦片、刷新 Open-Meteo 气象、按地名联网生成轨迹）使用；进山后完全支持飞行模式离线运行。</td>
+          <td>仅请求公开地理/气象接口，不含个人身份信息</td>
+        </tr>
+        <tr>
+          <td>相机闪光灯控制（闪光灯 API）</td>
+          <td>仅在您长按顶部「SOS」按钮时控制后置闪光灯发出摩斯电码求救信号，不拍摄、不录制、不访问任何照片视频。</td>
+          <td>绝不上传</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>二、第三方公开数据服务与 SDK 说明</h2>
+    <ul>
+      <li>本应用<strong>未集成</strong>任何第三方广告 SDK、推送 SDK、商业埋点统计 SDK 或社交登录 SDK。</li>
+      <li>当您主动使用联网缓存地图或刷新气象时，应用会直接向以下公开接口发起无个人身份参数的 HTTP 请求：
+        <ul>
+          <li>地图底图瓦片：Esri World Imagery / World Topo</li>
+          <li>公开地理与步道数据：OpenStreetMap contributors (ODbL)</li>
+          <li>海拔与天气预报：Open-Meteo</li>
+        </ul>
+      </li>
+      <li>如您在「导入行程 → 云端 AI 攻略提取配置」中自行填入第三方大模型 API Key（如 DeepSeek / 通义 / OpenAI），相关密钥仅保存在您手机本地，仅在您主动触发提取时由本机直连对应服务商。</li>
+    </ul>
+
+    <h2>三、数据存储、删除与您的权利</h2>
+    <ul>
+      <li>所有数据（导入的 GPX/KML/KMZ 路线、装备与应急联系人备注、离线地图缓存、对话上下文）均存储在应用私有目录中，您拥有完全控制权。</li>
+      <li>您可以随时在应用内「关于与设置 → 清理地图缓存」、「切换路线 → 清理导入」、或在系统设置中清除应用数据/卸载应用，所有本地数据将被彻底永久删除。</li>
+      <li>由于本应用无云端账号与服务器存储，无需单独提交账号注销申请。</li>
+    </ul>
+
+    <h2>四、户外安全免责声明</h2>
+    <div class="warn">
+      高海拔重装徒步及野外无人区穿越存在高原反应、失温、滑坠、迷路与极端天气等客观生命风险。本软件提供的轨迹、海拔、配速、预计到达时间、气象快照、离线急救原文与本地 AI 建议仅作为辅助参考，不替代专业手持 GPS、纸质等高线图、持证领队及专业医疗救治。进山前请务必核实当地最新政策与天气变化。
+    </div>
+
+    <h2>五、联系我们</h2>
+    <p>如您对本隐私政策或数据合规有任何疑问、意见或建议，请通过以下方式联系开发者：</p>
+    <ul>
+      <li>开发者主体：zhangchunxu</li>
+      <li>联系邮箱：<a href="mailto:trekpilot.app@outlook.com">trekpilot.app@outlook.com</a></li>
+      <li>APP 备案号：<em>[备案通过后填写，例如：X ICP备XXXXXXXX号-1A]</em></li>
+    </ul>
+
+    <footer>
+      © 2026 TrekPilot. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
