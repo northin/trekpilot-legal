@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrekPilot Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #111827;
+      --sub: #374151;
+      --muted: #6b7280;
+      --accent: #059669;
+      --border: #e5e7eb;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 { font-size: 17px; color: var(--accent); margin: 22px 0 8px; }
+    p, li { font-size: 14.5px; color: var(--sub); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px;
+      font-size: 13.5px;
+    }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    th { background: #f3f4f6; color: var(--text); }
+    .box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: #065f46;
+      margin: 14px 0;
+    }
+    .warn {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: #991b1b;
+      margin: 14px 0;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>TrekPilot Privacy Policy</h1>
+    <div class="meta">
+      App Name: TrekPilot (Zero-Drain Offline Trekking Co-Pilot)<br />
+      Package ID: com.trekpilot.app<br />
+      Effective Date: December 30, 2026
+    </div>
+
+    <div class="box">
+      <strong>Privacy First (100% On-Device · Zero Data Collection):</strong>
+      TrekPilot is an offline-first outdoor trekking tool. We do <strong>not</strong> require user accounts, do <strong>not</strong> integrate any third-party advertising, analytics, or crash-tracking SDKs, and do <strong>not</strong> collect, transmit, or share any personal data or device identifiers.
+    </div>
+
+    <h2>1. Data Collection &amp; Permissions</h2>
+    <p>All routes, GPS fixes, supply logs, emergency notes, and optional on-device AI chats remain strictly on your device. Permissions are requested only when you explicitly tap a feature:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Purpose</th>
+          <th>Cloud Upload</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Precise Location (Foreground only)</td>
+          <td>Used for on-demand single-shot GPS fixes only when you tap Locate or Start Navigation to calculate trail progress and off-track distance locally. Zero background location tracking.</td>
+          <td>Never uploaded</td>
+        </tr>
+        <tr>
+          <td>Internet Access (Optional)</td>
+          <td>Used only when you explicitly download offline map tiles, refresh weather snapshots, or generate a route online. Full airplane-mode operation is supported.</td>
+          <td>Public map/weather APIs only; no personal identifiers</td>
+        </tr>
+        <tr>
+          <td>Flashlight / Torch API</td>
+          <td>Used only when you long-press the SOS button to flash an international Morse SOS signal. No camera capture or media access.</td>
+          <td>Never uploaded</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Public Geographic &amp; Weather Services</h2>
+    <ul>
+      <li>When you choose to use optional online features, the app connects directly from your device to public services without any user-identifying tokens:
+        <ul>
+          <li>Map Tiles: Esri World Imagery / World Topo</li>
+          <li>Trail &amp; Place Data: OpenStreetMap contributors (ODbL)</li>
+          <li>Weather &amp; Elevation: Open-Meteo</li>
+        </ul>
+      </li>
+      <li>If you optionally enter your own third-party LLM API key (e.g., OpenAI / DeepSeek / Qwen) for route guide extraction, the key is stored locally on your device and sent only to the provider you configure when you initiate extraction.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>Because TrekPilot does not operate backend user servers or accounts, all app data resides solely in your device's local storage. You can delete cached maps or imported routes inside the app at any time, or erase all data permanently by clearing app storage or uninstalling the app.</p>
+
+    <h2>4. Outdoor Safety Disclaimer</h2>
+    <div class="warn">
+      Backcountry and high-altitude trekking involve inherent life-threatening risks including altitude sickness, hypothermia, falls, getting lost, and severe weather. Tracks, elevations, ETAs, weather snapshots, offline first-aid references, and on-device AI outputs are provided for auxiliary reference only and do not replace dedicated GPS units, paper topo maps, certified guides, or professional medical care.
+    </div>
+
+    <h2>5. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact the developer:</p>
+    <ul>
+      <li>Developer: zhangchunxu</li>
+      <li>Email: <a href="mailto:trekpilot.app@outlook.com">trekpilot.app@outlook.com</a></li>
+    </ul>
+
+    <footer>
+      © 2026 TrekPilot. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
